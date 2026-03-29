@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Technical_Stuff\\Programming\\C sharp\\Shopmarchentapp\\ShopMarchentApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1EE8044A-40C8-E928-5EB2-B82F10087D7E}|ShopMarchentApp\\ShopMarchentApp.csproj|d:\\technical_stuff\\programming\\c sharp\\shopmarchentapp\\shopmarchentapp\\shopmarchentapp\\mvvm\\viewmodel\\dashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EE8044A-40C8-E928-5EB2-B82F10087D7E}|ShopMarchentApp\\ShopMarchentApp.csproj|solutionrelative:shopmarchentapp\\mvvm\\viewmodel\\dashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EE8044A-40C8-E928-5EB2-B82F10087D7E}|ShopMarchentApp\\ShopMarchentApp.csproj|d:\\technical_stuff\\programming\\c sharp\\shopmarchentapp\\shopmarchentapp\\shopmarchentapp\\mvvm\\newfolder\\model\\kpicardmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EE8044A-40C8-E928-5EB2-B82F10087D7E}|ShopMarchentApp\\ShopMarchentApp.csproj|solutionrelative:shopmarchentapp\\mvvm\\newfolder\\model\\kpicardmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EE8044A-40C8-E928-5EB2-B82F10087D7E}|ShopMarchentApp\\ShopMarchentApp.csproj|d:\\technical_stuff\\programming\\c sharp\\shopmarchentapp\\shopmarchentapp\\shopmarchentapp\\mvvm\\view\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1EE8044A-40C8-E928-5EB2-B82F10087D7E}|ShopMarchentApp\\ShopMarchentApp.csproj|solutionrelative:shopmarchentapp\\mvvm\\view\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1EE8044A-40C8-E928-5EB2-B82F10087D7E}|ShopMarchentApp\\ShopMarchentApp.csproj|d:\\technical_stuff\\programming\\c sharp\\shopmarchentapp\\shopmarchentapp\\shopmarchentapp\\mvvm\\view\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{1EE8044A-40C8-E928-5EB2-B82F10087D7E}|ShopMarchentApp\\ShopMarchentApp.csproj|solutionrelative:shopmarchentapp\\mvvm\\view\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "KpiCardModel.cs",
+              "DocumentMoniker": "D:\\Technical_Stuff\\Programming\\C sharp\\Shopmarchentapp\\ShopMarchentApp\\ShopMarchentApp\\MVVM\\NewFolder\\Model\\KpiCardModel.cs",
+              "RelativeDocumentMoniker": "ShopMarchentApp\\MVVM\\NewFolder\\Model\\KpiCardModel.cs",
+              "ToolTip": "D:\\Technical_Stuff\\Programming\\C sharp\\Shopmarchentapp\\ShopMarchentApp\\ShopMarchentApp\\MVVM\\NewFolder\\Model\\KpiCardModel.cs",
+              "RelativeToolTip": "ShopMarchentApp\\MVVM\\NewFolder\\Model\\KpiCardModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T19:36:58.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DashBoardViewModel.cs",
+              "DocumentMoniker": "D:\\Technical_Stuff\\Programming\\C sharp\\Shopmarchentapp\\ShopMarchentApp\\ShopMarchentApp\\MVVM\\ViewModel\\DashBoardViewModel.cs",
+              "RelativeDocumentMoniker": "ShopMarchentApp\\MVVM\\ViewModel\\DashBoardViewModel.cs",
+              "ToolTip": "D:\\Technical_Stuff\\Programming\\C sharp\\Shopmarchentapp\\ShopMarchentApp\\ShopMarchentApp\\MVVM\\ViewModel\\DashBoardViewModel.cs",
+              "RelativeToolTip": "ShopMarchentApp\\MVVM\\ViewModel\\DashBoardViewModel.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAwwAwAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T16:22:59.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\Technical_Stuff\\Programming\\C sharp\\Shopmarchentapp\\ShopMarchentApp\\ShopMarchentApp\\MVVM\\View\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ShopMarchentApp\\MVVM\\View\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\Technical_Stuff\\Programming\\C sharp\\Shopmarchentapp\\ShopMarchentApp\\ShopMarchentApp\\MVVM\\View\\MainWindow.xaml.cs",
+              "RelativeToolTip": "ShopMarchentApp\\MVVM\\View\\MainWindow.xaml.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwCEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-29T16:21:04.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\Technical_Stuff\\Programming\\C sharp\\Shopmarchentapp\\ShopMarchentApp\\ShopMarchentApp\\MVVM\\View\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "ShopMarchentApp\\MVVM\\View\\MainWindow.xaml",
+              "ToolTip": "D:\\Technical_Stuff\\Programming\\C sharp\\Shopmarchentapp\\ShopMarchentApp\\ShopMarchentApp\\MVVM\\View\\MainWindow.xaml",
+              "RelativeToolTip": "ShopMarchentApp\\MVVM\\View\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-29T16:12:01.129Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
